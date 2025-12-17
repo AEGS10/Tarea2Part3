@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:layout_gravity="center_horizontal"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="Imagen decorativa"
+        android:layout_marginBottom="16dp"/>
+
+    <EditText
+        android:id="@+id/etNombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Nombre"
+        android:inputType="textPersonName"/>
+
+    <EditText
+        android:id="@+id/etCorreo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Correo"
+        android:inputType="textEmailAddress"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etTelefono"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Teléfono"
+        android:inputType="phone"
+        android:layout_marginTop="8dp"/>
+
+    <Button
+        android:id="@+id/btnEnviar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Enviar"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
+
+<!--    <?xml version="1.0" encoding="utf-8"?>-->
+<!--<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--android:padding="16dp"-->
+<!--android:layout_width="match_parent"-->
+<!--android:layout_height="match_parent">-->
+
+<!--<ImageView-->
+<!--    android:id="@+id/imgLogo"-->
+<!--    android:layout_width="120dp"-->
+<!--    android:layout_height="120dp"-->
+<!--    android:src="@mipmap/ic_launcher"-->
+<!--    android:contentDescription="Imagen decorativa"-->
+<!--    android:layout_centerHorizontal="true"/>-->
+
+<!--<EditText-->
+<!--    android:id="@+id/etNombre"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:hint="Nombre"-->
+<!--    android:layout_below="@id/imgLogo"-->
+<!--    android:layout_marginTop="16dp"/>-->
+
+<!--<EditText-->
+<!--    android:id="@+id/etCorreo"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:hint="Correo"-->
+<!--    android:layout_below="@id/etNombre"-->
+<!--    android:layout_marginTop="8dp"/>-->
+
+<!--<EditText-->
+<!--    android:id="@+id/etTelefono"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:hint="Teléfono"-->
+<!--    android:inputType="phone"-->
+<!--    android:layout_below="@id/etCorreo"-->
+<!--    android:layout_marginTop="8dp"/>-->
+
+<!--<Button-->
+<!--    android:id="@+id/btnEnviar"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="wrap_content"-->
+<!--    android:text="Enviar"-->
+<!--    android:layout_below="@id/etTelefono"-->
+<!--    android:layout_marginTop="16dp"/>-->
+<!--</RelativeLayout>-->
